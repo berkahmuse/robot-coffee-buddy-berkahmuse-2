@@ -33,10 +33,9 @@ files copied from any other account's repo.
 ## Session / usage
 
 - Builder: Muse subagent, agent_id d2e18bb8-25c5-4d07-a3f6-e031a448e7bb
-- Session file: the Muse app session for this subagent run
-  (~/agents/<agent>/sessions/d2e18bb8-25c5-4d07-a3f6-e031a448e7bb.jsonl;
-  bundle discovery finds it — a subagent cannot attach its own usage rows,
-  the top-level agent attaches them at bundle time).
+- Session file: ~/agents/agent-d2e18bb8-25c5-4d07-a3f6-e031a448e7bb/sessions/d2e18bb8-25c5-4d07-a3f6-e031a448e7bb.jsonl
+  (a subagent cannot attach its own usage rows, the top-level agent attaches
+  them at bundle time).
 - Usage jsonl: attached by the top-level agent at bundle time
   (muse-usage-berkahmuse-2.jsonl pattern used by earlier entries).
 
